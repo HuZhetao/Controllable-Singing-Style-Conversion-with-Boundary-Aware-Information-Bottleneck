@@ -1,0 +1,9 @@
+# Optional legacy pitch predictors and CAMPPlus modules, outside the main workflow.
+torchaudio>=2.2,<3
+pyworld>=0.3.2,<0.4
+torchcrepe>=0.0.20
+einops>=0.6
+local-attention>=1.9
+huggingface-hub>=0.20
+# Legacy HuBERT helpers also require a compatible fairseq environment.
+# fairseq 0.12.2 is not compatible with every modern Python/PyTorch combination.

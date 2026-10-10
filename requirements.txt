@@ -1,0 +1,11 @@
+# Install a matching CUDA build of PyTorch first when using an NVIDIA GPU.
+torch>=2.2,<3
+numpy>=1.23.5,<3
+scipy>=1.10,<2
+librosa>=0.10,<0.12
+soundfile>=0.12,<1
+tensorboard>=2.13,<3
+matplotlib>=3.7,<4
+tqdm>=4.64,<5
+openai-whisper>=20231117
+praat-parselmouth>=0.4.3,<0.5

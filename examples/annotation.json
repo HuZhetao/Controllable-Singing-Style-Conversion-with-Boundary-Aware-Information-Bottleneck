@@ -1,0 +1,19 @@
+[
+  {
+    "word": "synthetic-example",
+    "note": [60, 62],
+    "note_start": [0.0, 0.5],
+    "note_end": [0.5, 1.0],
+    "ph": ["a", "a"],
+    "ph_start": [0.0, 0.5],
+    "ph_end": [0.5, 1.0],
+    "mix": [1],
+    "falsetto": [0],
+    "breathy": [0],
+    "pharyngeal": [0],
+    "glissando": [0],
+    "vibrato": [0, 1],
+    "vibrato_start": [0.0, 0.5],
+    "vibrato_end": [0.5, 1.0]
+  }
+]
